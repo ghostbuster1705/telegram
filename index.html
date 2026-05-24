@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PravdaDirty Feed</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">PravdaDirty Feed</a>
+        <a
+          class="telegram-link"
+          href="https://t.me/s/pravdadirty"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Zum Telegram-Kanal</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <p class="eyebrow">Website auf Basis von t.me/s/pravdadirty</p>
+        <h1>Aktuelle Posts im Web-Format</h1>
+        <p class="lead">
+          Eine schnelle, uebersichtliche Landingpage mit den juengsten Themen
+          aus dem Kanal: Entertainment, Technik, Gesellschaft und mehr.
+        </p>
+      </section>
+
+      <section class="controls container" aria-label="Filter und Suche">
+        <div class="category-chips" id="categoryChips">
+          <button class="chip is-active" type="button" data-category="all">
+            Alle
+          </button>
+          <button class="chip" type="button" data-category="entertainment">
+            Entertainment
+          </button>
+          <button class="chip" type="button" data-category="tech">
+            Tech
+          </button>
+          <button class="chip" type="button" data-category="world">
+            Welt
+          </button>
+          <button class="chip" type="button" data-category="society">
+            Gesellschaft
+          </button>
+        </div>
+
+        <label class="search-wrap">
+          <span class="search-label">Suchen</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="z. B. iPhone, Cannes, Telegram ..."
+            autocomplete="off"
+          />
+        </label>
+      </section>
+
+      <section class="feed container" aria-live="polite">
+        <div class="feed-meta">
+          <p id="resultsLabel">Lade Beitraege...</p>
+        </div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p id="emptyState" class="empty-state hidden">
+          Keine Treffer. Passe Filter oder Suchbegriff an.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          Quelle:
+          <a href="https://t.me/s/pravdadirty" target="_blank" rel="noopener noreferrer"
+            >t.me/s/pravdadirty</a
+          >
+        </p>
+        <p class="muted">
+          Diese Seite ist eine eigenstaendige Web-Aufbereitung oeffentlich
+          einsehbarer Kanalinhalte.
+        </p>
+      </div>
+    </footer>
+
+    <noscript>Bitte JavaScript aktivieren, um den Feed anzuzeigen.</noscript>
+    <script src="./app.js"></script>
+  </body>
+</html>
